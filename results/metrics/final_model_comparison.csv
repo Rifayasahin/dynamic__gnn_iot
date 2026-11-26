@@ -1,0 +1,10 @@
+Metric,Dynamic GNN + GRU (V5),HistGradientBoosting (29 Features)
+PR-AUC,0.007951,0.451979
+ROC-AUC,0.438100,0.996211
+Precision,0.018968,0.609137
+Recall,0.268868,0.566038
+F1-Score,0.035437,0.586797
+True Positives,57,120
+False Positives,2948,77
+True Negatives,463259,466130
+False Negatives,155,92

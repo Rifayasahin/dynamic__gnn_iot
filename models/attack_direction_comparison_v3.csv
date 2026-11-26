@@ -1,0 +1,24 @@
+Feature,Train_AUC,Test_Backdoor_AUC,Train_Direction,Test_Direction,Direction_Changed,Direction_Difference
+DAppBytes,0.017725284133900353,0.816049770951611,Lower attack values,Higher attack values,True,0.7983244868177106
+DstLoad,0.040891731302590974,0.7903596127090844,Lower attack values,Higher attack values,True,0.7494678814064935
+DstRate,0.04121669508642805,0.7848437061583827,Lower attack values,Higher attack values,True,0.7436270110719547
+TotAppByte,0.2157724601603365,0.8865218324955741,Lower attack values,Higher attack values,True,0.6707493723352377
+DstJitter,0.017412295835992977,0.6190223279633944,Lower attack values,Higher attack values,True,0.6016100321274014
+DstBytes,0.016852026309846085,0.5650694387475707,Lower attack values,Higher attack values,True,0.5482174124377246
+DstLoss,0.018873087026727155,0.5644814741577057,Lower attack values,Higher attack values,True,0.5456083871309785
+DstPkts,0.016649616641517106,0.5136988606283929,Lower attack values,Higher attack values,True,0.4970492439868758
+SrcBytes,0.21774367118954535,0.574701957438859,Lower attack values,Higher attack values,True,0.35695828624931364
+TotBytes,0.2161642507958879,0.5528345504553791,Lower attack values,Higher attack values,True,0.3366702996594912
+SrcPkts,0.2244457883706075,0.5284797169416727,Lower attack values,Higher attack values,True,0.30403392857106526
+TotPkts,0.22073222230828682,0.5159696300181825,Lower attack values,Higher attack values,True,0.2952374077098957
+Dur,0.39581363008249043,0.6770550511795899,Lower attack values,Higher attack values,True,0.28124142109709943
+Sum,0.3962164121679499,0.6774046559850672,Lower attack values,Higher attack values,True,0.28118824381711727
+Rate,0.502703105672025,0.7807550039214504,Higher attack values,Higher attack values,False,0.27805189824942533
+DstJitAct,0.4978172353483931,0.7446009538398017,Lower attack values,Higher attack values,True,0.24678371849140862
+SIntPkt,0.540535580237533,0.301756308467884,Higher attack values,Lower attack values,True,0.23877927176964903
+SrcJitAct,0.7482394432243913,0.5366481469422584,Higher attack values,Higher attack values,False,0.2115912962821329
+Mean,0.6723937097599941,0.8234395566290478,Higher attack values,Higher attack values,False,0.15104584686905365
+SrcJitter,0.3397803192974421,0.2082272062240067,Lower attack values,Lower attack values,False,0.13155311307343542
+DIntPkt,0.016883002804819983,0.13538809952870967,Lower attack values,Lower attack values,False,0.11850509672388969
+TcpRtt,0.018928367629477864,0.016928669348472633,Lower attack values,Lower attack values,False,0.0019996982810052306
+SynAck,0.01892354544322754,0.016928669348472633,Lower attack values,Lower attack values,False,0.0019948760947549084

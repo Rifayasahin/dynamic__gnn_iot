@@ -1,0 +1,27 @@
+﻿V5 DIRECTIONAL TEMPORAL GNN + GRU - FINAL TEST RESULTS
+======================================================
+
+Model: Directional GINE + GRU
+Node features: 58
+Edge features: 29
+Training snapshots: 4-40
+Validation snapshots: 41-51
+Test snapshots: 52-84
+
+Threshold: 0.000724680023
+Threshold selection: Validation diagnostic threshold
+
+Test records: 466419
+Normal records: 466207
+Attack records: 212
+
+PR-AUC: 0.007951
+ROC-AUC: 0.438100
+
+Precision: 0.018968
+Recall: 0.268868
+F1-score: 0.035437
+
+Confusion Matrix:
+[[463259   2948]
+ [   155     57]]

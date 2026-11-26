@@ -1,0 +1,27 @@
+
+29-FEATURE HISTGRADIENT BASELINE - FINAL TEST RESULTS
+=====================================================
+
+Model: HistGradientBoosting
+Features: 29
+Training snapshots: 4-40
+Validation snapshots: 41-51
+Test snapshots: 52-84
+
+Threshold: 0.008575639824
+Threshold selection: Maximum F1 on validation data
+
+Test records: 466419
+Normal records: 466207
+Attack records: 212
+
+PR-AUC: 0.451979
+ROC-AUC: 0.996211
+
+Precision: 0.609137
+Recall: 0.566038
+F1-score: 0.586797
+
+Confusion Matrix:
+[[466130     77]
+ [    92    120]]

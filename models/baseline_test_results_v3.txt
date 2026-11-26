@@ -1,0 +1,23 @@
+
+FINAL BASELINE TEST RESULTS
+===========================
+
+Model: HistGradientBoosting
+Features: 23
+Test snapshots: 52-84
+Threshold: 0.05
+
+Test records: 466419
+Normal records: 466207
+Attack records: 212
+
+PR-AUC: 0.196062
+ROC-AUC: 0.939297
+
+Precision: 0.000000
+Recall: 0.000000
+F1-score: 0.000000
+
+Confusion Matrix:
+[[466176     31]
+ [   212      0]]
